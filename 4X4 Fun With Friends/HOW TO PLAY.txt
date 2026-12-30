@@ -1,0 +1,51 @@
+4X4 FUN WITH FRIENDS   (test build, Windows 10 or 11, 64 bit)
+
+START
+1. Extract the whole ZIP to a folder first. Do not start the game from inside the ZIP.
+2. Start 4X4FunWithFriends.exe.
+   Windows may say "Windows protected your PC", because the game is not signed yet.
+   Only continue (More info, Run anyway) if you got the ZIP straight from your friend.
+
+PLAY TOGETHER OVER STEAM
+Everyone: start Steam, sign in with your own account, then start the game. Everyone needs this same build.
+You must be Steam friends. Steam shows the game as "Spacewar". That is Valve's test number and is normal.
+Host:    Host a convoy, then press Invite next to your friend's name.
+Friend:  keep the game open. The invite appears at the top right: press Join.
+         You can also use Join a convoy and pick the friend who is hosting.
+Then:    choose a truck, press Ready. The host presses Drive out.
+If you lose the connection, join the same convoy again. You get your own truck back.
+
+PLAY ON THE SAME NETWORK (no Steam needed)
+Host: Host a convoy. Friend: Join a convoy, pick the game from the list or type the address the host sees.
+The host must allow the game in Windows Firewall when Windows asks.
+
+THE GOAL
+Get EVERY truck to camp. A dead truck on a tow line counts.
+
+DRIVING
+W A S D        Throttle, brake, steer
+Hold Q         Clutch in, hand on the shifter. Move the mouse to change gear, let go of Q to drive.
+               1 3 5 are up, 2 4 R are down. Reverse: stand still with the brake held.
+Space          Parking brake (it is ON when you start)
+1 2 3 4        2H  2L  4H  4L   (stop before changing between high and low)
+Z / X          Front / rear diff lock
+R / T          Winch in / winch out (hold)
+C              First or third person
+V              Look behind        L  Headlamps
+
+ON FOOT
+E              Get out or in (stop first)
+F / G          Pick up, clip on, unhook  /  put down or stow
+Left mouse     Hold to saw, drill, refuel, repair or push
+B              Brake of a truck you are standing at
+Shift / Space  Run / hop
+Tab            Map and convoy        Esc  Menu, retry from the last turnout
+
+STUCK IN THE BOG
+Drill an anchor into solid rock or clip on to a friend's truck, take your own winch hook there (F),
+get back in and hold R. Trucks can be winched in a chain.
+
+IF SOMETHING GOES WRONG
+Write down what you were doing and the time, and send this file to your friend:
+%USERPROFILE%\AppData\LocalLow\4X4 Fun With Friends\4X4 Fun With Friends\Player.log
+(paste that line into the address bar of a folder window)
