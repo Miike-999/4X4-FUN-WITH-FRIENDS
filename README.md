@@ -2,18 +2,23 @@
 
 Co-op off-roading for 1 to 4 players on Windows 10 or 11. Get every truck to camp. A dead truck on a tow line counts.
 
-**Play:** open the `4X4 Fun With Friends` folder and start `4X4FunWithFriends.exe`. Everyone in a convoy needs the same build.
+## [Download the latest version (ZIP)](https://github.com/Miike-999/4X4-FUN-WITH-FRIENDS/releases/latest/download/4X4-Fun-With-Friends-Windows.zip)
 
-**With friends:** start Steam, then *Host a convoy* and invite from the list. Steam shows the game as "Spacewar", its test number. On one network, *Join a convoy* also works without Steam.
+1. Extract the whole ZIP to a folder.
+2. Start `4X4FunWithFriends.exe`. Windows may warn you, because the game is not signed yet.
 
-Controls and troubleshooting are in `4X4 Fun With Friends/HOW TO PLAY.txt`.
+**With friends:** start Steam, then *Host a convoy* and invite from the list. Steam shows the game as "Spacewar", its test number. On one network, *Join a convoy* also works without Steam. Everyone needs the same version.
 
-## This build: 0.2.0 (31 December 2026)
+Controls and troubleshooting are in `HOW TO PLAY.txt` next to the game.
 
-- You start at the Cedar Pass Outpost, a garage where you change your truck, paint and tyres, and choose where each tool rides
-- Passenger seats work in your own truck and your friends' trucks, and doors shut again
-- Working mirrors that show the road behind
-- New driver with a real face and hands that close round the wheel, the shifter and the tools
-- Deep mud: wheels dig in, push up ruts and throw mud, the ruts slowly close, and tyres clog
-- A winch on the front and the back of every truck
-- Not compatible with 0.1.0. Everyone needs this build
+## What's new in 0.2.0 (31 December 2026)
+
+- **Garage:** you start at the Cedar Pass Outpost. Change your truck, paint and tyres, and choose where each tool rides
+- **Seats:** passenger seats work in your own truck and your friends' trucks, and doors shut again
+- **Mirrors** show the road behind you
+- **Driver:** new face, body and hands that close round the wheel, the shifter and the tools
+- **Mud:** wheels dig in, push up ruts and throw mud. Tyres clog, and deep mud traps you
+- **Winches:** one on the front and one on the back of every truck
+- Everyone in a convoy needs this version. It does not work with 0.1.0
+
+Older versions: [CHANGELOG.md](CHANGELOG.md)
