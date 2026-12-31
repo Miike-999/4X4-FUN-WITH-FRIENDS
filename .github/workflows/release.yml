@@ -14,7 +14,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GAME: 4X4 Fun With Friends
-      ZIP: 4X4-Fun-With-Friends-Windows.zip
+      DOWNLOAD: 4X4-Fun-With-Friends-Windows.zip
     steps:
       - uses: actions/checkout@v5
       - name: Say that it started
@@ -33,7 +33,7 @@ jobs:
           echo "version=$v" >> "$GITHUB_OUTPUT"
           if gh release view "v$v" > /dev/null 2>&1; then echo "v$v is already released"; echo "new=false" >> "$GITHUB_OUTPUT"; else echo "new=true" >> "$GITHUB_OUTPUT"; fi
           awk '/^## /{n++; next} n==1' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
-          printf '\n**To play:** download `%s` below, extract the whole ZIP, then start `4X4FunWithFriends.exe`. Controls are in `HOW TO PLAY.txt`.\n' "$ZIP" >> "$RUNNER_TEMP/notes.md"
+          printf '\n**To play:** download `%s` below, extract the whole ZIP, then start `4X4FunWithFriends.exe`. Controls are in `HOW TO PLAY.txt`.\n' "$DOWNLOAD" >> "$RUNNER_TEMP/notes.md"
       - name: Get the game files
         if: steps.v.outputs.new == 'true'
         run: |
@@ -47,8 +47,8 @@ jobs:
           V: ${{ steps.v.outputs.version }}
         run: |
           exec > >(tee -a "$RUNNER_TEMP/log.txt") 2>&1; set -x
-          zip -qr "$RUNNER_TEMP/$ZIP" "$GAME"
-          gh release create "v$V" "$RUNNER_TEMP/$ZIP" --title "4X4 Fun With Friends $V" --notes-file "$RUNNER_TEMP/notes.md" --target "$GITHUB_SHA" --latest
+          zip -qr "$RUNNER_TEMP/$DOWNLOAD" "$GAME"
+          gh release create "v$V" "$RUNNER_TEMP/$DOWNLOAD" --title "4X4 Fun With Friends $V" --notes-file "$RUNNER_TEMP/notes.md" --target "$GITHUB_SHA" --latest
       - name: Say how it went
         if: always()
         run: bash "$RUNNER_TEMP/say.sh" "${{ job.status }}"
