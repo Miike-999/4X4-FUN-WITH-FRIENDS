@@ -22,6 +22,11 @@ The host must allow the game in Windows Firewall when Windows asks.
 THE GOAL
 Get EVERY truck to camp. A dead truck on a tow line counts.
 
+THE OUTPOST
+You start in the garage. Stand by your truck or at the workbench and press H to set it up:
+truck, paint, tyres, and where each tool rides. The clock starts when you drive out.
+There is a mud pit beside the yard to practise in.
+
 DRIVING
 W A S D        Throttle, brake, steer
 Hold Q         Clutch in, hand on the shifter. Move the mouse to change gear, let go of Q to drive.
@@ -30,19 +35,23 @@ Space          Parking brake (it is ON when you start)
 1 2 3 4        2H  2L  4H  4L   (stop before changing between high and low)
 Z / X          Front / rear diff lock
 R / T          Winch in / winch out (hold)
+Y              Choose which winch R and T work: both, front or rear
+H              Change seat
 C              First or third person
 V              Look behind        L  Headlamps
 
 ON FOOT
-E              Get out or in (stop first)
+E              Get out or in (stop first). The door you stand at decides the seat:
+               left front drives, the others are passenger seats.
 F / G          Pick up, clip on, unhook  /  put down or stow
 Left mouse     Hold to saw, drill, refuel, repair or push
 B              Brake of a truck you are standing at
 Shift / Space  Run / hop
 Tab            Map and convoy        Esc  Menu, retry from the last turnout
 
-STUCK IN THE BOG
-Drill an anchor into solid rock or clip on to a friend's truck, take your own winch hook there (F),
+STUCK IN THE MUD
+4L, both diff locks, a low gear and a steady foot. Spinning the wheels digs you in deeper.
+Drill an anchor into solid rock or clip on to a friend's truck, take your front or rear winch hook there (F),
 get back in and hold R. Trucks can be winched in a chain.
 
 IF SOMETHING GOES WRONG

@@ -8,10 +8,12 @@ Co-op off-roading for 1 to 4 players on Windows 10 or 11. Get every truck to cam
 
 Controls and troubleshooting are in `4X4 Fun With Friends/HOW TO PLAY.txt`.
 
-## This build (30 December 2026)
+## This build: 0.2.0 (31 December 2026)
 
-- Steam multiplayer with an in-game friends list and invites
-- Hold Q to put your hand on the shifter and move the mouse to change gear
-- Shifter box only while shifting. No speedometer box in first person, the dashboard shows it
-- Fixed: a friend lost control when two trucks came within about 5 m of each other
-- Fixed: trucks tipped over at the start of the rocky bypass, and a rock blocked its exit
+- You start at the Cedar Pass Outpost, a garage where you change your truck, paint and tyres, and choose where each tool rides
+- Passenger seats work in your own truck and your friends' trucks, and doors shut again
+- Working mirrors that show the road behind
+- New driver with a real face and hands that close round the wheel, the shifter and the tools
+- Deep mud: wheels dig in, push up ruts and throw mud, the ruts slowly close, and tyres clog
+- A winch on the front and the back of every truck
+- Not compatible with 0.1.0. Everyone needs this build
