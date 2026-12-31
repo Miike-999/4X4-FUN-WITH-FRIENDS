@@ -17,6 +17,15 @@ jobs:
       ZIP: 4X4-Fun-With-Friends-Windows.zip
     steps:
       - uses: actions/checkout@v5
+      - name: Say that it started
+        run: |
+          cat > "$RUNNER_TEMP/say.sh" <<'EOF'
+          # Leaves a short note on the release-status branch, which Art/publish.sh reads.
+          d=$(mktemp -d); { echo "$1 $GITHUB_SHA $(date -u +%H:%M:%S)"; tail -c 3000 "$RUNNER_TEMP/log.txt" 2>/dev/null; } > "$d/status.txt"
+          export GIT_INDEX_FILE="$d/index"; b=$(git hash-object -w "$d/status.txt"); git update-index --add --cacheinfo "100644,$b,status.txt"
+          c=$(git -c user.name=release -c user.email=release@users.noreply.github.com commit-tree "$(git write-tree)" -m "$1"); git push -q -f --no-verify origin "$c:refs/heads/release-status"
+          EOF
+          bash "$RUNNER_TEMP/say.sh" started
       - name: Is this version new?
         id: v
         run: |
@@ -28,6 +37,7 @@ jobs:
       - name: Get the game files
         if: steps.v.outputs.new == 'true'
         run: |
+          exec > >(tee -a "$RUNNER_TEMP/log.txt") 2>&1; set -x; df -h . | tail -1
           git lfs pull
           test "$(stat -c %s "$GAME/4X4FunWithFriends_Data/data.unity3d")" -gt 100000000
           test "$(head -c 2 "$GAME/4X4FunWithFriends.exe")" = "MZ"
@@ -36,5 +46,9 @@ jobs:
         env:
           V: ${{ steps.v.outputs.version }}
         run: |
+          exec > >(tee -a "$RUNNER_TEMP/log.txt") 2>&1; set -x
           zip -qr "$RUNNER_TEMP/$ZIP" "$GAME"
           gh release create "v$V" "$RUNNER_TEMP/$ZIP" --title "4X4 Fun With Friends $V" --notes-file "$RUNNER_TEMP/notes.md" --target "$GITHUB_SHA" --latest
+      - name: Say how it went
+        if: always()
+        run: bash "$RUNNER_TEMP/say.sh" "${{ job.status }}"
