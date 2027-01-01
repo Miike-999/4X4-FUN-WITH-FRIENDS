@@ -1,0 +1,12 @@
+success 3ebb4ed660d7b91550be1c8a72cb4b2d95278345 05:24:20
++ df -h .
++ tail -1
+/dev/root        72G   59G   13G  83% /
++ git lfs pull
+++ stat -c %s '4X4 Fun With Friends/4X4FunWithFriends_Data/data.unity3d'
++ test 1220048708 -gt 100000000
+++ head -c 2 '4X4 Fun With Friends/4X4FunWithFriends.exe'
++ test MZ = MZ
++ zip -qr /home/runner/work/_temp/4X4-Fun-With-Friends-Windows.zip '4X4 Fun With Friends'
++ gh release create v0.4.0 /home/runner/work/_temp/4X4-Fun-With-Friends-Windows.zip --title '4X4 Fun With Friends 0.4.0' --notes-file /home/runner/work/_temp/notes.md --target 3ebb4ed660d7b91550be1c8a72cb4b2d95278345 --latest
+https://github.com/Miike-999/4X4-FUN-WITH-FRIENDS/releases/tag/v0.4.0
