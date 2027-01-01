@@ -6,53 +6,88 @@ START
    Windows may say "Windows protected your PC", because the game is not signed yet.
    Only continue (More info, Run anyway) if you got the ZIP straight from your friend.
 
+TWO GAMES IN ONE
+Bitter River             Move in to the old family garage, scavenge the county, bring things home, survive.
+Cedar Pass expedition    The original convoy game: get EVERY truck to camp. A dead truck on a tow line counts.
+
 PLAY TOGETHER OVER STEAM
 Everyone: start Steam, sign in with your own account, then start the game. Everyone needs this same build.
 You must be Steam friends. Steam shows the game as "Spacewar". That is Valve's test number and is normal.
-Host:    Host a convoy, then press Invite next to your friend's name.
-Friend:  keep the game open. The invite appears at the top right: press Join.
-         You can also use Join a convoy and pick the friend who is hosting.
-Then:    choose a truck, press Ready. The host presses Drive out.
-If you lose the connection, join the same convoy again. You get your own truck back.
+Bitter River
+  Host:    Move in with friends (or Continue with friends). Then Esc, Friends, press Invite next to a name.
+  Friend:  keep the game open. The invite appears at the top right: press Join.
+           You can also use Join a friend and pick the friend who is hosting.
+Cedar Pass
+  Host a convoy / Join a convoy work the same way. Choose a truck, press Ready. The host presses Drive out.
+If you lose the connection, join again. You get your own place back.
+The home lives on the host's PC and is saved there.
 
 PLAY ON THE SAME NETWORK (no Steam needed)
-Host: Host a convoy. Friend: Join a convoy, pick the game from the list or type the address the host sees.
+Host as above. Friend: Join a friend, pick the game from the list or type the address the host sees.
 The host must allow the game in Windows Firewall when Windows asks.
 
-THE GOAL
-Get EVERY truck to camp. A dead truck on a tow line counts.
+FIRST HOUR IN BITTER RIVER
+1. You wake in the house. Tab shows the map. The mouse wheel zooms it.
+2. I opens your pack and what lies nearby.
+3. Fuel the yellow truck: stand at the home pump and press P for the fuel tools.
+4. Drive out of the gate. North is Old Town: wheels, a battery, furniture, planks.
+   East on State 6 is Copper City.
+5. The blue pickup in Old Town has no front wheels. Put two on, clip the winch line to it, tow it home.
+6. At home: O beside a truck opens the workshop, N crafts, V builds, K at the gun bench.
+7. Noise draws the infected, in town and at home. Shut the road gate and close the gaps in the fence.
+8. A wound bleeds until you bind it. F1 opens field care. 1 and 2 use what is on your belt.
 
-THE OUTPOST
-You start in the garage. Stand by your truck or at the workbench and press H to set it up:
-truck, paint, tyres, and where each tool rides. The clock starts when you drive out.
-There is a mud pit beside the yard to practise in.
-
-DRIVING
-W A S D        Throttle, brake, steer
+IN THE CAB
+W S A D        Throttle, brake, steer
 Hold Q         Clutch in, hand on the shifter. Move the mouse to change gear, let go of Q to drive.
                1 3 5 are up, 2 4 R are down. Reverse: stand still with the brake held.
 Space          Parking brake (it is ON when you start)
 1 2 3 4        2H  2L  4H  4L   (stop before changing between high and low)
 Z / X          Front / rear diff lock
 R / T          Winch in / winch out (hold)
-Y              Choose which winch R and T work: both, front or rear
-H              Change seat
-C              First or third person
-V              Look behind        L  Headlamps
+Y              Which winch R and T work: both, front or rear
+K / J          Trailer / hitch          U  Vehicle on or off the flatbed
+H              Change seat              C  First or third person
+V              Look behind              L  Headlamps
+P              Ignition                 O  Cab heater
+I              Wipers                   N  Horn
 
 ON FOOT
-E              Get out or in (stop first). The door you stand at decides the seat:
-               left front drives, the others are passenger seats.
-F / G          Pick up, clip on, unhook  /  put down or stow
-Left mouse     Hold to saw, drill, refuel, repair or push
-B              Brake of a truck you are standing at
-Shift / Space  Run / hop
-Tab            Map and convoy        Esc  Menu, retry from the last turnout
+W S A D        Walk       Shift  Run       Ctrl  Crouch, quiet       Space  Hop
+E              Get in or out (stop first). The door you stand at decides the seat.
+F / G          Take, lift, fit, clip a hook, gate  /  set down, load, let go
+Q              Strap a load, turn it, undo
+Left mouse     Hold to work, shove, swing or fire
+T / Z          Flashlight / throw a noisemaker
+I              Pack and storage         N  Craft              V  Build at home
+O              Service the truck beside you                   P  Fuel tools
+H              Spray paint a truck at home; mend the helicopter
+K / J          Fishing bait, gun bench / field work
+B              Brake of a truck you are towing
 
-STUCK IN THE MUD
-4L, both diff locks, a low gear and a steady foot. Spinning the wheels digs you in deeper.
-Drill an anchor into solid rock or clip on to a friend's truck, take your front or rear winch hook there (F),
-get back in and hold R. Trucks can be winched in a chain.
+ANYWHERE
+Tab  Map    Esc  Menu    M  Mute    F1  Health    F2  Forecast    F3  Journal and crew    F4  Home
+All keys can be changed under Controls.
+
+THE HELICOPTER (south of the fuel pump)
+P starts the turbine. Wait for READY, then hold Space to go up, Ctrl to go down.
+W S A D tilts, Q and E turn. Let go and it hovers by itself. E steps out when it stands.
+
+MUD
+Mud lies on the rough trails. Use 4H or 4L, both diff locks, a low gear and a steady foot.
+Spinning wheels dig you in and throw mud into the radiator. Watch the temperature at the top of the screen.
+Too hot: let it cool, then O beside the truck, Engine, Flush.
+Stuck: drill an anchor into solid rock or use a friend's truck, clip your winch hook there (F),
+get back in and hold R.
+
+SAVES
+The home saves itself every minute and when you leave. It is in this folder:
+%USERPROFILE%\AppData\LocalLow\4X4 Fun With Friends\4X4 Fun With Friends\county
+"Start over" never deletes a home. The old one stays there with the date in its name.
+
+GOOD TO KNOW
+This is a test build. Nobody has played all of it yet.
+A gamepad drives, flies and works the menus. Walking needs keyboard and mouse.
 
 IF SOMETHING GOES WRONG
 Write down what you were doing and the time, and send this file to your friend:
